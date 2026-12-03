@@ -1,0 +1,14 @@
+nextgen-ledger/
+├── backend/              # FastAPI application
+│   ├── main.py
+│   ├── requirements.txt
+│   ├── Dockerfile
+│   └── ...
+├── frontend/             # React/Vue/HTML frontend
+│   ├── package.json
+│   ├── public/
+│   ├── src/
+│   └── build/            # Generated after npm run build
+├── README.md
+├── .gitignore
+└── docker-compose.yml    # Optional for local development
